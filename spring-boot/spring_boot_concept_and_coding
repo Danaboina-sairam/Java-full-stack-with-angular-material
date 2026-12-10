@@ -503,7 +503,7 @@ private Resource careerLessonsFile;
 application.properties
 ----------------------
 
-app.name=Insurance
+app.name=motor
 app.timeout=30
 
 
@@ -527,7 +527,7 @@ public class AppConfig {
 
 application.properties
 ----------------------
-app.name=Insurance
+app.name=motor
 app.timeout=30
 app.retry-count=3
 app.enabled=true
@@ -549,11 +549,11 @@ public class AppProperties {
 
 
 @Service
-public class InsuranceService {
+public class MotorService {
 
     private final AppProperties properties;
 
-    public InsuranceService(AppProperties properties) {
+    public MotorService(AppProperties properties) {
         this.properties = properties;
     }
 
