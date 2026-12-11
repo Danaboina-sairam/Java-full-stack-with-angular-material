@@ -42,13 +42,13 @@ Middleware : tomcat which sits between application and os(request routing, http 
 
 OS : windows, linux
 
-Virtulization : virtual server
+Virtulization : virtual server(1 physical server - 1 application is costly , 1 physical server - Many virtual machines)
 
 RAM : In memory
 
 CPU : Computing
 
-storage : HDD, SDD
+storage : HDD, SDD(permanent storages)
 
 Networking : Router, switch, cables etc
 
