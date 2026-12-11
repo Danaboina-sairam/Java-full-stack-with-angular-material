@@ -5,8 +5,30 @@ scalable: increase or decrease on requirement basis
 on-demand: provide services based on the rent
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 AWS Account Setup
 -----------------
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -24,6 +46,14 @@ CAAS: CONTAINER AS A SERVICE
 FAAS: FUNCTION AS A SERVICE
 
 SAAS: SOFTWARE AS A SERVICE
+
+
+
+
+
+
+
+
 
 
 
@@ -59,6 +89,17 @@ Networking : Router, switch, cables etc
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 AWS Global Infrastructure:
 --------------------------
 ->Region
@@ -66,10 +107,37 @@ AWS Global Infrastructure:
 ->Local Zone
 ->Edge Location(Pop i.e Point of Presence)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Disaster Recovery Metrics:
 --------------------------
 ->RPO
 ->RTO
+
+
+
+
+
+
+
+
+
+
+
+
 
 Disaster Recover Strategies:
 ----------------------------
@@ -77,6 +145,16 @@ Disaster Recover Strategies:
 ->Pilot Light
 ->Active-Passive(Warm Standby)
 ->Active-Active
+
+
+
+
+
+
+
+
+
+
 
 
 
